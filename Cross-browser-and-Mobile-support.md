@@ -1,4 +1,4 @@
-# Cross-Browser Test Coverage (0.2.0)
+# Cross browser and Mobile support (0.2.0)
 
 ## Unit Test (test/index.html)
 - Chrome 57.0.2987.110 (64-bit): passed
